@@ -8,7 +8,7 @@ export default defineConfig({
     target: 'es2019',
     lib: {
       entry: 'src/loupe.ts',
-      name: 'Loupe',
+      name: 'LoupeSnippetBundle',
       formats: ['iife'],
       fileName: () => 'loupe.js',
     },

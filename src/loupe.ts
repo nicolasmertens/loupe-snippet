@@ -899,6 +899,8 @@ class Loupe {
           consoleErrors,
           failedRequests,
           elementInfo: this.elementInfo,
+          pageUrl: this.pageUrl,
+          userInstructions: note || this.aiDraft,
           hp: this.hpInput.value,
           ts: this.formOpenedAt,
         }
@@ -907,6 +909,8 @@ class Loupe {
           project: this.cfg.project,
           type: this.selectedType,
           elementInfo: this.elementInfo,
+          description: note || this.aiDraft,
+          url: this.pageUrl,
           userInstructions: note || this.aiDraft,
           aiDraft: this.aiDraft || undefined,
           consoleErrors,
